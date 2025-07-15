@@ -16,6 +16,8 @@ https://www.youtube.com/playlist?list=PLi5f_8atzNkeHjj6iQ37AWAqGvDQ87swU
 (This will teach you how C# works, how to start Visual Studio etc...)
 
 
+
+
 To improve the GTACOP mod:
 
 
