@@ -17,6 +17,8 @@ https://www.youtube.com/playlist?list=PLi5f_8atzNkeHjj6iQ37AWAqGvDQ87swU
 
 
 
+***
+
 **To improve the GTACOP mod:**
 
 
@@ -44,6 +46,8 @@ Which means when you join a server, it says "Connection Successful"
 
 Try changing it to "What's up, users" or anything 
 
+
+***
 
 **SCRIPTHOOKVDOTNET DOCUMENTATION**
 
