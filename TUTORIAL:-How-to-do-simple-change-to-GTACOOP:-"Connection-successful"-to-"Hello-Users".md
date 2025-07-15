@@ -71,3 +71,8 @@ Example Main.cs I editted Connection Successful to Hello Users when you connect.
 
 
 ![](https://media.discordapp.net/attachments/1394439507616596118/1394664504968609842/image.png?ex=6877a209&is=68765089&hm=fb46459a85f913f08987904ff9a7a969d281b45dc269098395e8015ad4713f5f&=&format=webp&quality=lossless)
+
+
+To see your build progress, click Output next to Error list
+
+![](https://media.discordapp.net/attachments/1394439507616596118/1394676851409944646/image.png?ex=6877ad89&is=68765c09&hm=0189f2b54f809dff5aee9d93c57020b013762845cd1600d4e2bf734a98a910a8&=&format=webp&quality=lossless)
