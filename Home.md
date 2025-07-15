@@ -1,4 +1,4 @@
-Steps to start GTACOOP project:
+Steps to start modding GTACOOP project
 
 Download the code from the github
 https://github.com/oldnapalm/GTACoop
