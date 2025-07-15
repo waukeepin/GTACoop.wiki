@@ -1,0 +1,2 @@
+Go to https://visualstudio.microsoft.com/downloads/ Download Community version click Free Download. Open VisualStudioSetup.exe
+![](https://media.discordapp.net/attachments/1394439507616596118/1394655200823742635/image.png?ex=6877995f&is=687647df&hm=107ed129988d7537663d8e9bf36d14b92fd82d2afd7ec5cd031acc51871d7a78&=&format=webp&quality=lossless)
