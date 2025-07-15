@@ -1,4 +1,4 @@
-Steps to start modding GTACOOP project
+**Steps to start modding GTACOOP project**
 
 Download the code from the github
 https://github.com/oldnapalm/GTACoop
@@ -17,8 +17,7 @@ https://www.youtube.com/playlist?list=PLi5f_8atzNkeHjj6iQ37AWAqGvDQ87swU
 
 
 
-
-To improve the GTACOP mod:
+**To improve the GTACOP mod:**
 
 
 Download the source code above (Github)
@@ -45,6 +44,8 @@ Which means when you join a server, it says "Connection Successful"
 
 Try changing it to "What's up, users" or anything 
 
+
+**SCRIPTHOOKVDOTNET DOCUMENTATION**
 
 https://nitanmarcel.github.io/scripthookvdotnet/index.html
 
