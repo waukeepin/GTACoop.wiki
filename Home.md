@@ -36,15 +36,14 @@ Test your changes (make backup gtacoop.dll) by replacing the new gtacoop.dll int
 Example: easy one to change is the  Client/Main.cs file
 
 
-You have if (data.Message.ToString().Equals("Welcome back, use /login (password) to login to your account"))
+You have: Notification.Show("Connection Successful!");
 
 
 
-Which means when you join a server, it tend to say "Welcome back, use /login (password) to login to your account"
+Which means when you join a server, it says "Connection Successful"
 
 
 Try changing it to "What's up, users" or anything 
-
 
 
 https://nitanmarcel.github.io/scripthookvdotnet/index.html
