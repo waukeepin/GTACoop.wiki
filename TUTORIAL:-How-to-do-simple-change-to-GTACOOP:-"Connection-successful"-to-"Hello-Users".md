@@ -1,78 +1,76 @@
 Go to https://visualstudio.microsoft.com/downloads/ Download Community version click Free Download. Open VisualStudioSetup.exe
 
-![](https://media.discordapp.net/attachments/1394439507616596118/1394655200823742635/image.png?ex=6877995f&is=687647df&hm=107ed129988d7537663d8e9bf36d14b92fd82d2afd7ec5cd031acc51871d7a78&=&format=webp&quality=lossless)
 
-![](https://media.discordapp.net/attachments/1394439507616596118/1394655201033453638/image.png?ex=6877995f&is=687647df&hm=2a66b6dc648896df818bf7a9b330e1d79a83ccde86a375357a3873ea9cc24542&=&format=webp&quality=lossless)
+<img width="396" height="678" alt="image" src="https://github.com/user-attachments/assets/f17f8f29-4fa1-46c9-a3c0-68b5a9cb3b65" />
+
+
+<img width="506" height="570" alt="image" src="https://github.com/user-attachments/assets/b426f9ea-dc0c-4507-ac44-e2ceb9fa6822" />
 
 
 During installation, choose .NET Desktop development, for the optional choose the ones Checked in the image. Feel free to uncheck the below ones if the installer checked it for you
 
-
-![](https://media.discordapp.net/attachments/1394439507616596118/1394655763384893570/image.png?ex=687799e5&is=68764865&hm=a5dbbaadbc37908c8796cfa272a0e2223322b1fa52380b44e4da0755488de40c&=&format=webp&quality=lossless)
+<img width="1172" height="445" alt="image" src="https://github.com/user-attachments/assets/a16b929e-5d0b-43fa-aa45-854855d10365" />
 
 
 Open Visual Studio 2022, Open Project, Solution. Open the GTACOOP-Master (you download from https://github.com/oldnapalm/GTACoop), choose GTACOOP.sln
 
 
-![](https://media.discordapp.net/attachments/1394439507616596118/1394657222134468699/image.png?ex=68779b41&is=687649c1&hm=e99a3529f929926d807965e01449badddbb9fd54cfa1b2cc559757f75acbfd04&=&format=webp&quality=lossless)
+<img width="1018" height="669" alt="image" src="https://github.com/user-attachments/assets/c42fd33b-88a8-4944-a08b-c926a20bed7b" />
 
-![](https://media.discordapp.net/attachments/1394439507616596118/1394657222449168546/image.png?ex=68779b41&is=687649c1&hm=d8a268a3f67ad3fc30c06124c5228b96462859297cc54c4915c8c6cef035db38&=&format=webp&quality=lossless)
+
+<img width="782" height="498" alt="image" src="https://github.com/user-attachments/assets/75f81418-53e4-47b5-8423-b857ba301881" />
+
 
 
 In Your GTACoop-master, make a folder named MyLibraries, then put/copy  6 files in the image (Lemon, Lidgren,... protobuf) from your GTACOOP mod files (you downloaded from GTA5-mods or github). Copy 3 Scripthook files from your game folder
 
+<img width="628" height="332" alt="image" src="https://github.com/user-attachments/assets/476d60b6-de4c-4fb3-9186-b3df077ac02c" />
 
-![](https://media.discordapp.net/attachments/1394439507616596118/1394658752749113506/image.png?ex=68779cae&is=68764b2e&hm=d2529fc077c8903490b640b07a4d1e13831ca722d6c53e213b6f8b0bef060f1f&=&format=webp&quality=lossless)
+<img width="642" height="264" alt="image" src="https://github.com/user-attachments/assets/278a85dc-f2c4-4faf-9807-07c8a39e658f" />
 
-![](https://media.discordapp.net/attachments/1394439507616596118/1394658753009156146/image.png?ex=68779cae&is=68764b2e&hm=7653c643fd65b48da9250c01c796e88c7f2acc981f4d08ada87879d5ea2dc919&=&format=webp&quality=lossless)
 
 
 Go to Tools > NuGet Package Managaer > Package Manager Settings. Then in Options window,  Click on NuGet Package Manager, go to Package Sources, paste into Source: https://gitlab.com/api/v4/projects/20574571/packages/nuget/index.json , Name it whatever you want, click Update, Click OK
 
+<img width="688" height="416" alt="image" src="https://github.com/user-attachments/assets/dcc63b01-17a9-45ba-8b98-50228c92ccbd" />
 
-![](https://media.discordapp.net/attachments/1394439507616596118/1394659860230049845/image.png?ex=68779db6&is=68764c36&hm=c9622634bae13c70b68d78f3fe00200ca9d4f3e90fc6b1a83da4445da99018ae&=&format=webp&quality=lossless)
-
-![](https://media.discordapp.net/attachments/1394439507616596118/1394659860523647037/image.png?ex=68779db6&is=68764c36&hm=4dce1438373d9ea4b6dc2e8f0dc4def87076e730e242ca4eaef6e0665ecdb369&=&format=webp&quality=lossless)
 
 
 Go to Tools > NuGet Package Managaer > Manage Nuget Packages for Solution. Go to Browse, search lidgren.network. Click on lidgren.network, tick the the boxes below Version, then Click Install
 
 
-![](https://media.discordapp.net/attachments/1394439507616596118/1394660558845907074/image.png?ex=68779e5c&is=68764cdc&hm=5b1a2484efd818f619696ac1a43c040b0795f01e301ebd51be4ce1cecfea2533&=&format=webp&quality=lossless)
+<img width="672" height="424" alt="image" src="https://github.com/user-attachments/assets/e34d0d29-e217-499c-bf02-9dbffac3b6e5" />
 
-![](https://media.discordapp.net/attachments/1394439507616596118/1394660559181320335/image.png?ex=68779e5c&is=68764cdc&hm=7130df60922d0f617e91b6f86e1f1d532feb6c1bde5426b4c33a992a0fddd6d8&=&format=webp&quality=lossless)
-
+<img width="1576" height="648" alt="image" src="https://github.com/user-attachments/assets/695070ba-7a64-4559-8358-24b58fd3df9b" />
 
 You might get errors from Debug.cs file, in Solution Explorer, GTACOOP, Debug.cs,  do this: in the line 20-21, and line 32-40, Click Ctrl + / to comment them. If this is successful, you wont have any errors below
 
 
-![](https://media.discordapp.net/attachments/1394439507616596118/1394661349052780644/image.png?ex=68779f19&is=68764d99&hm=08e39dcbe917e6b188a163a0810b6fbdd37fff30c11f0cc58ffa5b32b24d6c4e&=&format=webp&quality=lossless&width=1435&height=756)
-
+<img width="1435" height="756" alt="image" src="https://github.com/user-attachments/assets/5202e8d9-f0e5-468e-ad80-b0ef21086765" />
 
 Go to Build, Build GTACOOP, (if you have the COPY exit code 1 error, its ok, you can get rid of by going to Solution Explorer, GTACOOP, Properties, Build Events, get rid of Post-build event command line), If the Build has no error Go to Client>Bin>Debug, copy the new GTACOOP.dll and replace the old one in your GTA v/Scripts folder with this new one
 
-![](https://media.discordapp.net/attachments/1394439507616596118/1394662906599309353/image.png?ex=6877a08c&is=68764f0c&hm=a005fe982f59962e9a0822518927646ea9203cfc4ae44b9579ad4ee78732173e&=&format=webp&quality=lossless)
+<img width="639" height="300" alt="image" src="https://github.com/user-attachments/assets/b75ad3c1-4277-47d6-8417-32ee6d643bd7" />
 
-![](https://media.discordapp.net/attachments/1394439507616596118/1394662906880065707/image.png?ex=6877a08c&is=68764f0c&hm=bdff9c64ace78ec57e6118428ff944353ddf5173d612f02b528e2fcb2321241c&=&format=webp&quality=lossless)
+<img width="635" height="452" alt="image" src="https://github.com/user-attachments/assets/3ec22037-61c0-4321-bbdd-20fb76216589" />
 
-![](https://media.discordapp.net/attachments/1394439507616596118/1394662907433979924/image.png?ex=6877a08c&is=68764f0c&hm=ed629c54baa0b446298000d24c3b17a7df027663da3b2d4384653c6f27f00568&=&format=webp&quality=lossless)
+<img width="1068" height="680" alt="image" src="https://github.com/user-attachments/assets/4c85aa4d-23cd-405a-b62a-68df4bf9e350" />
 
 
 Example Main.cs I editted Connection Successful to Hello Users when you connect. If you want to load the changes quickly, go to ScriptHookVDotNet.ini (in your game folder), add a key to ConsoleKeyBinding (ex: F4), Now during your game, press F4, to open the console, then type Reload() (Capitalized, to reload the dll files)
 
 
-![](https://media.discordapp.net/attachments/1394439507616596118/1394664503827759316/image.png?ex=6877a209&is=68765089&hm=3bfb7a77c8f806f9424b23836298cc0a34bfcea611405b682207814b1cbdfc96&=&format=webp&quality=lossless)
+<img width="902" height="487" alt="image" src="https://github.com/user-attachments/assets/efcd173b-6fb0-4a5d-98dd-6074ac26d861" />
 
 
-![](https://media.discordapp.net/attachments/1394439507616596118/1394664504318627850/image.png?ex=6877a209&is=68765089&hm=d28871efbb1ba167c2ad6aeae06ec265dd0d6b6d570507bcc543364c5d5e539f&=&format=webp&quality=lossless)
+<img width="902" height="511" alt="image" src="https://github.com/user-attachments/assets/1848df54-9437-47b0-b1b4-ebc24e695b03" />
+
+<img width="466" height="148" alt="image" src="https://github.com/user-attachments/assets/f9077b5f-b853-4c5a-bcba-05aa98b013c6" />
 
 
-![](https://media.discordapp.net/attachments/1394439507616596118/1394664504692047982/image.png?ex=6877a209&is=68765089&hm=afb42c44c449eaa37744535ea040478056b00ed09246bda5b11628cc7a8ac7aa&=&format=webp&quality=lossless)
-
-
-![](https://media.discordapp.net/attachments/1394439507616596118/1394664504968609842/image.png?ex=6877a209&is=68765089&hm=fb46459a85f913f08987904ff9a7a969d281b45dc269098395e8015ad4713f5f&=&format=webp&quality=lossless)
+<img width="716" height="592" alt="image" src="https://github.com/user-attachments/assets/21226cb8-6f5e-4595-8d6a-fa1d3070f1a1" />
 
 
 To see your build progress, click Output next to Error list
 
-![](https://media.discordapp.net/attachments/1394439507616596118/1394677157300539452/image.png?ex=6877add2&is=68765c52&hm=d8bd26a867242e5bfcf82f65c4ad0612d1f4a61a6b513fce8357d4bcf0a5c2a8&=&format=webp&quality=lossless)
+<img width="580" height="366" alt="image" src="https://github.com/user-attachments/assets/5c9d9249-2843-4482-9451-4d6cf17f9667" />
