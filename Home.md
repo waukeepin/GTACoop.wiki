@@ -19,7 +19,7 @@ https://www.youtube.com/playlist?list=PLi5f_8atzNkeHjj6iQ37AWAqGvDQ87swU
 
 ***
 
-**To improve the GTACOP mod:**
+**To improve the GTACOOP mod:**
 
 
 Download the source code above (Github)
